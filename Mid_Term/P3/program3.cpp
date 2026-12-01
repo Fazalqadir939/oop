@@ -1,6 +1,6 @@
 #include <iostream>
-#include "title.h"
-#include "problem3.h"
+#include "..\P2\title.h"
+#include "..\P3\problem3.h"
 using namespace std;
 
     FullName::FullName(const char * ti,const char * f,char m,const char * l,const char * h):TitledName(ti,f,m,l){

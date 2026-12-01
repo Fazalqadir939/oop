@@ -1,6 +1,6 @@
 #ifndef problem3_H
 #define problem3_H
-#include "title.h"
+#include "..\P2\title.h"
 class FullName:public TitledName{
     char * honour{};
     public:

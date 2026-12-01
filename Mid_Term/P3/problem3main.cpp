@@ -1,5 +1,5 @@
 #include<iostream>
-#include "problem3.h"
+#include "..\P3\problem3.h"
 using namespace std;
 int main(){
     FullName name1 {"Mr.","Certified",'F',"Programmer","Khagga"};

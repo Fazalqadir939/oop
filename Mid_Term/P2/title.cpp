@@ -1,6 +1,6 @@
 #include <iostream>
 #include "title.h"
-#include "prog1.h"
+#include "..\P1\prog1.h"
 using namespace std;
     TitledName::TitledName(const char * ti,const char * f,char m , const char *l):Name(f,m,l){
         dynamicCopy(t,ti);

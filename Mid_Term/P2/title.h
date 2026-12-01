@@ -1,6 +1,6 @@
 #ifndef title_H
 #define title_H
-#include "prog1.h"
+#include "..\P1\prog1.h"
 class TitledName:public Name{
     char * t;
     public:
