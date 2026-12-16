@@ -14,3 +14,9 @@
     double BalancePass::getBalance() const{
         return balance;
     }
+    bool BalancePass::CanBoard(const String& currentDate) const {
+    return isActive() && (balance >= PerRideCost);
+}
+void BalancePass::RecordRide() {
+    balance -= PerRideCost;
+}
